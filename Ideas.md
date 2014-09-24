@@ -1,6 +1,6 @@
 ### Ideas for implementation
 
-The following is a very general list of aggregations I would like to implement. Feel free to propose your own by contacting me or through GitHub issue tracker :)
+The following is a very general list of aggregations I would like to implement. Feel free to propose your own by contacting me or by using the issue tracker :)
 
 - harmonic average
 - geometric average
@@ -23,9 +23,9 @@ The following is a very general list of aggregations I would like to implement. 
 - geo - distance between
 - geo - area
 - geo - total distance
-- -count-
-- -sum-
-- -mean (including weighted mean)-
-- -product-
-- -min-
-- -max-
+- ~~count~~
+- ~~sum~~
+- ~~mean (including weighted mean)~~
+- ~~product~~
+- ~~min~~
+- ~~max~~
