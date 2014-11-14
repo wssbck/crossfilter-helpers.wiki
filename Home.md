@@ -6,4 +6,13 @@ Crossfilter Helpers delivers a collection of predefined reduction functions that
 
 ### Usage
 
+#### General patterns
+
 [in progress]
+
+Each helper function returns a set of four functions for use with Crossfilter's reduce():
+
+  * add - for incremental reduction of a group
+  * rem - for decremental reduction of a group
+  * ini - for returning initial value, before any elements of a group are reduced
+  * acc - for accessing reduced value of a group
