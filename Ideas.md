@@ -5,6 +5,7 @@ The following is a very general list of aggregations I would like to implement. 
 - harmonic average
 - geometric average
 - expected value
+- mode
 - variance
 - standard deviation
 - correlation coefficients
@@ -23,6 +24,9 @@ The following is a very general list of aggregations I would like to implement. 
 - geo - distance between
 - geo - area
 - geo - total distance
+- present value
+- first of
+- last of
 - ~~count~~
 - ~~sum~~
 - ~~mean (including weighted mean)~~
