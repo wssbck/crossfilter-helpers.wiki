@@ -24,6 +24,8 @@ and one accessor:
 
 #### Sum
 
+#### Product
+
 #### Mean
 
 #### Min
