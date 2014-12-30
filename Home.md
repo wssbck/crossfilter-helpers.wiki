@@ -19,3 +19,13 @@ Each helper returns a set of four functions, three for use with Crossfilter's re
 and one accessor:
 
   * acc - for accessing reduced value of a group
+
+#### Count
+
+#### Sum
+
+#### Mean
+
+#### Min
+
+#### Max
