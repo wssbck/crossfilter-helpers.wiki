@@ -1,4 +1,8 @@
-### Ideas for implementation
+### Enhancements
+
+- Using arbitrary precision library by default to avoid problems with floating point arithmetic inconsistencies
+
+### Aggregations for implementation
 
 The following is a very general list of aggregations I would like to implement. Feel free to propose your own by contacting me or by using the issue tracker :)
 
