@@ -24,6 +24,8 @@ Specific usage examples follow in sections dedicated to particular helpers.
 
 Counts the number of elements in a group.
 
+Given a crossfilter dimension:
+
 ```javascript
 var
 	helpers   = require('crossfilter-helpers'),
@@ -34,7 +36,13 @@ var
 
 dimension.group().reduce(reduceAdd, reduceRem, reduceIni);
 
-console.log( reduceAcc() )
+```
+
+Counting elements of the first group:
+
+```javascript
+
+console.log( reduceAcc( reduce.all()[0].value ) );
 
 ```
 
