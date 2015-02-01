@@ -14,7 +14,7 @@ Crossfilter's [reduce()](https://github.com/square/crossfilter/wiki/API-Referenc
 
   * one updating reduction value when an element is added to a group
   * one updating reduction value when an element is removed from a group
-  * finally, one returning initial reduction for a group (or reduction value of an empty group)
+  * finally, one returning initial reduction for a group
 
 The main purpose of Crossfilter Helpers is to generate these functions based on a type of reduction users want to apply to their Crossfilter groups. Each of the helper functions from Crossfilter Helpers returns an object with four fields, three for use as parameters mentioned above (add, rem, ini) and one accessor function (acc) for accessing reduced value of a group.
 
@@ -42,6 +42,14 @@ Counting elements of the first group:
 ```javascript
 
 console.log( reduceAcc( reduce.all()[0].value ) );
+
+```
+
+Initial value: 0
+
+```javascript
+
+console.log( reduceAcc( reduceIni() ) );
 
 ```
 
