@@ -32,9 +32,8 @@ var
 	reduceAdd = helpers.count().add,
 	reduceRem = helpers.count().rem,
 	reduceIni = helpers.count().ini,
-	reduceAcc = helpers.count().acc;
-
-dimension.group().reduce(reduceAdd, reduceRem, reduceIni);
+	reduceAcc = helpers.count().acc,
+    reduce    = dimension.group().reduce(reduceAdd, reduceRem, reduceIni);
 
 ```
 
