@@ -4,7 +4,27 @@
 
 Crossfilter Helpers is a collection of generators creating reduction functions that can be plugged into Crossfilter's reduce(), saving time and effort required for taking advantage of Crossfilter's notable flexibility.
 
-For the sake of consistency reductions by count and by sum are reimplemented in Crossfilter Helpers as well. This, together with returned accessor functions, will be helpful when used with code that is automatically calling for proper reduction based on input from a user interface, for example in data analytics dashboards.
+For the sake of consistency reductions by count and by sum are reimplemented in Crossfilter Helpers as well. This, together with returned accessor functions, will be helpful when used with code that is automatically calling for proper reduction based on input from a user interface, for example in data analytic dashboards.
+
+## Installation
+
+Install with npm:
+
+```javascript
+npm install crossfilter-helpers
+```
+
+Build from source:
+
+```javascript
+gulp build
+```
+
+Run tests with Jasmine:
+
+```javascript
+gulp test
+```
 
 ## Usage
 
