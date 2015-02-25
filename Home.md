@@ -2,9 +2,9 @@
 
 [Crossfilter](http://square.github.io/crossfilter/) is a Javascript library for fast analysis of multivariate datasets. One of its core methods, [reduce()](https://github.com/square/crossfilter/wiki/API-Reference#group_reduce), is an implementation of the reduce phase in a typical map-reduce workflow. Since Crossfilter's creators want to keep the library fast, simple and versatile, they offer only two reductions out of the box - [reduce by count](https://github.com/square/crossfilter/wiki/API-Reference#group_reduceCount) and [reduce by sum](https://github.com/square/crossfilter/wiki/API-Reference#group_reduceSum). Other types of reductions have to be implemented by the user herself.
 
-Crossfilter Helpers is a collection of generators creating reduction functions that can be plugged into Crossfilter's reduce(), saving time and effort required for taking advantage of Crossfilter's notable flexibility.
+Crossfilter Helpers is a collection of generators creating reduction functions that can be plugged into Crossfilter's reduce(), taking advantage of its notable flexibility.
 
-For the sake of consistency reductions by count and by sum are reimplemented in Crossfilter Helpers as well. This, together with returned accessor functions, will be helpful when used with code that is automatically calling for proper reduction based on input from a user interface, for example in data analytic dashboards.
+For the sake of consistency and accuracy of calculations, reductions by count and by sum are reimplemented in Crossfilter Helpers. This, together with returned accessor functions, will be helpful when used with code that is automatically calling for proper reduction based on input from a user interface, for example in data analytic dashboards.
 
 ## Installation
 
