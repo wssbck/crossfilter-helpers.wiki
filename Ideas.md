@@ -27,6 +27,7 @@ The following is a very general list of aggregations I would like to implement. 
 - present value
 - first of
 - last of
+- logical values (logic gates - does this even make sense in this context?)
 - ~~count~~
 - ~~sum~~
 - ~~mean (including weighted mean)~~
