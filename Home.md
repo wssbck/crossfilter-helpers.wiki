@@ -4,7 +4,7 @@
 
 Crossfilter Helpers is a collection of generators returning various reduction functions that can be passed to Crossfilter's reduce(). For the sake of consistency, reductions by count and by sum are reimplemented in Crossfilter Helpers.
 
-To make sure that the results of calculations are accurate, some reduction functions employ [decimal.js](https://github.com/MikeMcl/decimal.js/).
+To ensure accuracy of calculations, some reduction functions employ [decimal.js](https://github.com/MikeMcl/decimal.js/).
 
 ## Installation
 
