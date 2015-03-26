@@ -14,6 +14,12 @@ Install with npm:
 npm install crossfilter-helpers
 ```
 
+Install with Bower:
+
+```javascript
+bower install crossfilter-helpers
+```
+
 Build from source:
 
 ```javascript
