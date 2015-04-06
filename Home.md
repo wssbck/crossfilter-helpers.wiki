@@ -51,7 +51,7 @@ var dimension = crossfilter(data).dimension(fn);
 
 ```
 
-#### Count
+#### Reduce by Count
 
 Counts the number of elements of a group.
 
@@ -83,7 +83,7 @@ console.log( reduceAcc( reduceIni() ) );
 
 ```
 
-#### Sum
+#### Reduce by Sum
 
 Calculates the sum of elements of a group.
 
@@ -91,7 +91,7 @@ Given a dataset with entries as follows:
 
 ```javascript
 
-{ order_id : 1, 'order_total' : 200 }
+{ 'order_id' : 1, 'order_total' : 200 }
 
 ```
 
@@ -115,7 +115,7 @@ var
 
 ```
 
-Counting elements of the first group:
+Order total of all orders in the first group:
 
 ```javascript
 
@@ -131,22 +131,22 @@ console.log( reduceAcc( reduceIni() ) );
 
 ```
 
-#### Product
+#### Reduce by Product
 
 tbd
 
-#### Mean
+#### Reduce by Mean
 
 tbd
 
-#### Min
+#### Reduce by Min
 
 tbd
 
-#### Max
+#### Reduce by Max
 
 tbd
 
-#### Spread
+#### Reduce by Spread
 
 tbd
