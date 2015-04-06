@@ -133,7 +133,58 @@ console.log( reduceAcc( reduceIni() ) );
 
 #### Reduce by Product
 
-tbd
+Calculates the product of elements of a group.
+
+Given a dataset with entries as follows:
+
+```javascript
+[
+    ...
+    { 'decade' : 2000, 'year' : 2000, 'gdp_growth' : 0.03 },
+    { 'decade' : 2000, 'year' : 2001, 'gdp_growth' : 0.04 },
+    ...
+    { 'decade' : 2010, 'year' : 2010, 'gdp_growth' : 0.02 },
+    { 'decade' : 2010, 'year' : 2011, 'gdp_growth' : 0.05 },
+    ...
+]
+
+```
+
+Let's calculate total growth of gdp in any given decade:
+
+```javascript
+
+// accessor function returning order total from every entry
+var fn = function(d) {
+	return d.gdp_growth + 1;
+}
+
+// fn is a required parameter
+var
+	helpers    = require('crossfilter-helpers'),
+	reduceAdd  = helpers.product(fn).add,
+	reduceRem  = helpers.product(fn).rem,
+	reduceIni  = helpers.product(fn).ini,
+	reduceAcc  = helpers.product(fn).acc,
+    reduceProd = dimension.group().reduce(reduceAdd, reduceRem, reduceIni);
+
+```
+
+Total gdp growth per decade:
+
+```javascript
+
+console.log( reduceAcc( reduceProd.all()[0].value ) );
+
+```
+
+Initial value: 1
+
+```javascript
+
+console.log( reduceAcc( reduceIni() ) );
+
+```
 
 #### Reduce by Mean
 
