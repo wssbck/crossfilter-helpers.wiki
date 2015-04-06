@@ -46,7 +46,8 @@ Specific usage examples follow. In each of them we will assume that we already h
 
 ```javascript
 
-var dimension = crossfilter(data).dimension(fn); // fn is some dimension accessor function
+// fn is some dimension accessor function
+var dimension = crossfilter(data).dimension(fn);
 
 ```
 
