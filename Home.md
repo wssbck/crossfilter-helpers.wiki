@@ -55,8 +55,6 @@ var dimension = crossfilter(data).dimension(fn);
 
 Counts the number of elements of a group.
 
-Given a crossfilter dimension:
-
 ```javascript
 
 var
@@ -73,7 +71,7 @@ Counting elements of the first group:
 
 ```javascript
 
-console.log( reduceAcc( reduce.all()[0].value ) );
+console.log( reduceAcc( reduceCount.all()[0].value ) );
 
 ```
 
@@ -86,6 +84,52 @@ console.log( reduceAcc( reduceIni() ) );
 ```
 
 #### Sum
+
+Calculates the sum of elements of a group.
+
+Given a dataset with entries as follows:
+
+```javascript
+
+{ order_id : 1, 'order_total' : 200 }
+
+```
+
+Let's sum over order totals:
+
+```javascript
+
+// accessor function returning order total from every entry
+var fn = function(d) {
+	return d.order_total;
+}
+
+// fn is a required parameter
+var
+	helpers   = require('crossfilter-helpers'),
+	reduceAdd = helpers.sum(fn).add,
+	reduceRem = helpers.sum(fn).rem,
+	reduceIni = helpers.sum(fn).ini,
+	reduceAcc = helpers.sum(fn).acc,
+    reduceSum = dimension.group().reduce(reduceAdd, reduceRem, reduceIni);
+
+```
+
+Counting elements of the first group:
+
+```javascript
+
+console.log( reduceAcc( reduceSum.all()[0].value ) );
+
+```
+
+Initial value: 0
+
+```javascript
+
+console.log( reduceAcc( reduceIni() ) );
+
+```
 
 #### Product
 
